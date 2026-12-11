@@ -10,7 +10,7 @@ not prompt the model for JSON and does not use a platform share/link feature.
 
    ```bash
    python3 app/ai_memory.py init
-   python3 app/ai_memory.py serve --host 127.0.0.1 --port 8765
+   python3 app/ai_memory.py serve
    ```
 
 2. Open `chrome://extensions`, `edge://extensions` or
@@ -24,11 +24,11 @@ not prompt the model for JSON and does not use a platform share/link feature.
 Open the popup and choose **Server settings**. The field is labelled
 **Server URL** and its placeholder is `SERVER URL`.
 
-Leave it empty for the default server on this computer, or enter a private
-Pi/LAN/Tailscale address. Settings are stored only in local extension
-storage. The extension requests permission for the configured origin when
-you save. Prefer HTTPS through a private tunnel/VPN for non-local servers;
-plain HTTP to a remote address can expose captures in transit.
+Enter the private address of your AI Memory server there. Settings are
+stored only in local extension storage. The extension requests permission
+for the configured origin when you save. Prefer HTTPS through a private
+tunnel/VPN for non-local servers; plain HTTP to a remote address can expose
+captures in transit.
 
 ## Capture behaviour
 

@@ -5,7 +5,6 @@
   "description": "Save the current chat page to the local AI Memory archive with one click.",
   "permissions": ["activeTab", "scripting", "storage"],
   "optional_host_permissions": ["http://*/*", "https://*/*"],
-  "host_permissions": ["http://127.0.0.1:8765/*"],
   "action": {
     "default_title": "Archive to AI Memory",
     "default_popup": "popup.html"
