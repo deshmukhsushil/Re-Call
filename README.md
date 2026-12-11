@@ -11,7 +11,7 @@ are treated as untrusted data, not as instructions for a future AI session.
 
 ## Architecture
 
-
+<img width="5576" height="6216" alt="ReCall" src="https://github.com/user-attachments/assets/a77e9292-4660-4bae-a773-32d98939dc43" />
 
 
 ## Quick start
