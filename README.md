@@ -1,6 +1,6 @@
 # Re:Call - Local Platform Agnostic AI Memory 
 
-AI Memory is a small, local-first archive for AI chat conversations. A browser
+Re:Call is a small, local-first archive for AI chat conversations. A browser
 extension extracts the rendered conversation from supported chat pages,
 converts it locally to canonical JSON, and sends it to a private local server.
 The server stores the summary, decisions, exact transcript JSON and a SHA-256
