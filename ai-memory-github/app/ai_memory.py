@@ -885,7 +885,7 @@ def handle_archive_form() -> bytes:
       </p>
       <p id='captureStatus' class='meta'>No capture yet.</p>
       <label>Capture instruction (voice or clipboard)
-        <textarea id='instructionBox' rows='4' placeholder='Speak or paste an instruction such as: archive under resume skills, keep the decisions, do not attach the resume.'></textarea>
+        <textarea id='instructionBox' rows='4' placeholder='Speak or paste an instruction such as: archive under this topic, keep the decisions, use a short title.'></textarea>
       </label>
       <label>Captured chat text / transcript
         <textarea id='rawBox' rows='10' placeholder='Clipboard text will appear here. You can also paste manually if browser clipboard permission is denied.'></textarea>
@@ -905,7 +905,7 @@ def handle_archive_form() -> bytes:
       <label>Summary <textarea name='summary' rows='10' required></textarea></label>
       <label>Raw notes or transcript (optional) <textarea name='raw' rows='10'></textarea></label>
       <label>Decisions, one per line <textarea name='decisions' rows='6'></textarea></label>
-      <label>Tags, comma-separated <input name='tags' placeholder='consulting, resume, capture'></label>
+      <label>Tags, comma-separated <input name='tags' placeholder='capture, project, work'></label>
       <button type='submit'>Archive</button>
     </form>
 
