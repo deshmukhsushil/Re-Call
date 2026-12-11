@@ -50,7 +50,7 @@ class AiMemoryTest(unittest.TestCase):
         payload = ai_memory.normalize_capture_payload(
             {
                 "raw": "First useful line\nSecond line",
-                "instructions": "Archive under resume skills",
+                "instructions": "Archive under this topic",
                 "source_url": "https://chat.example.com/c/123",
                 "tags": ["Capture", "Resume"],
             }

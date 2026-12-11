@@ -1,14 +1,12 @@
 const input = document.getElementById('serverUrl');
 const statusEl = document.getElementById('status');
-const DEFAULT_SERVER_URL = 'http://127.0.0.1:8765';
-
 function setStatus(text) {
   statusEl.textContent = text;
 }
 
 function normaliseServerUrl(value) {
   const trimmed = (value || '').trim();
-  if (!trimmed) return DEFAULT_SERVER_URL;
+  if (!trimmed) return '';
   const url = new URL(trimmed);
   if (!['http:', 'https:'].includes(url.protocol)) {
     throw new Error('Use an http:// or https:// server URL.');
@@ -45,11 +43,16 @@ chrome.storage.local.get({serverUrl: ''}, ({serverUrl}) => {
 document.getElementById('saveBtn').addEventListener('click', async () => {
   try {
     const serverUrl = normaliseServerUrl(input.value);
+    if (!serverUrl) {
+      await chrome.storage.local.set({serverUrl: ''});
+      setStatus('Cleared. Enter SERVER URL when you are ready to connect an AI Memory server.');
+      return;
+    }
     const origin = new URL(serverUrl).origin;
     const granted = await chrome.permissions.request({origins: [`${origin}/*`]});
     if (!granted) throw new Error('Permission for that server origin was not granted.');
 
-    await chrome.storage.local.set({serverUrl: input.value.trim() ? serverUrl : ''});
+    await chrome.storage.local.set({serverUrl});
     setStatus(
       isRemotePlainHttp(serverUrl)
         ? 'Saved with a warning: plain HTTP to a remote address can expose captures in transit.'

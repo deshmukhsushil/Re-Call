@@ -1,7 +1,6 @@
 const statusEl = document.getElementById('status');
 const button = document.getElementById('archiveBtn');
 const settingsButton = document.getElementById('settingsBtn');
-const DEFAULT_SERVER_URL = 'http://127.0.0.1:8765';
 
 function setStatus(text) {
   statusEl.textContent = text;
@@ -10,7 +9,7 @@ function setStatus(text) {
 async function getServerBase() {
   const stored = await chrome.storage.local.get({serverUrl: ''});
   const value = (stored.serverUrl || '').trim();
-  if (!value) return DEFAULT_SERVER_URL;
+  if (!value) throw new Error('Set SERVER URL in Server settings before archiving.');
   const url = new URL(value);
   return url.href.replace(/\/$/, '');
 }
