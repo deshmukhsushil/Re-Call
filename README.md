@@ -1,4 +1,4 @@
-# AI Memory
+# Re:Call - Local Platform Agnostic AI Memory 
 
 AI Memory is a small, local-first archive for AI chat conversations. A browser
 extension extracts the rendered conversation from supported chat pages,
