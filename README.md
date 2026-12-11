@@ -11,7 +11,8 @@ are treated as untrusted data, not as instructions for a future AI session.
 
 ## Architecture
 
-[![Architecture diagram of deshmukhsushil/re-call](https://gitdiagram.com/deshmukhsushil/re-call/diagram.png)](https://gitdiagram.com/deshmukhsushil/re-call?utm_source=readme&utm_medium=picture)
+
+
 
 ## Quick start
 
