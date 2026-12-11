@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Archive to AI Memory",
+  "version": "0.1.0",
+  "description": "Save the current chat page to the local AI Memory archive with one click.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "host_permissions": ["http://127.0.0.1:8765/*"],
+  "action": {
+    "default_title": "Archive to AI Memory",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}

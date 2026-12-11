@@ -1,0 +1,24 @@
+{
+  "topic": "inbox",
+  "title": "Synthetic example conversation",
+  "summary": "USER:\nHow do I run a local service?\n\nASSISTANT:\nStart it from the repository root and open the local URL.",
+  "transcript": {
+    "schema_version": 2,
+    "messages": [
+      {
+        "sequence": 1,
+        "role": "user",
+        "content": "How do I run a local service?"
+      },
+      {
+        "sequence": 2,
+        "role": "assistant",
+        "content": "Start it from the repository root and open the local URL.",
+        "tools": [
+          {"name": "web_search", "detail": "Project documentation"}
+        ]
+      }
+    ]
+  },
+  "tags": ["example"]
+}

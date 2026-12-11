@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Memory settings</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #17202b; }
+      label { display: block; font-weight: 650; margin-bottom: 0.4rem; }
+      input { width: 100%; box-sizing: border-box; padding: 0.6rem; margin-bottom: 0.75rem; }
+      button { padding: 0.6rem 1rem; }
+      .help { color: #5b6877; }
+      #status { min-height: 1.5em; }
+    </style>
+  </head>
+  <body>
+    <h1>AI Memory settings</h1>
+    <label for="serverUrl">Server URL</label>
+    <input id="serverUrl" placeholder="SERVER URL" autocomplete="off" spellcheck="false">
+    <p class="help">
+      Leave this blank to use AI Memory on this computer. For a Pi or another
+      device, enter its private address. Prefer HTTPS through a private tunnel
+      or VPN for non-local servers; plain HTTP to a remote address can expose
+      captures in transit.
+    </p>
+    <button id="saveBtn" type="button">Save settings</button>
+    <p id="status" role="status"></p>
+    <script src="options.js"></script>
+  </body>
+</html>

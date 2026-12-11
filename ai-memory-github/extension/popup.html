@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <style>
+      body { font-family: system-ui, sans-serif; width: 280px; padding: 14px; color: #17202b; }
+      h1 { font-size: 16px; margin: 0 0 8px; }
+      p { font-size: 13px; color: #5b6877; }
+      button { width: 100%; padding: 10px; margin-top: 10px; cursor: pointer; }
+      #status { min-height: 36px; }
+    </style>
+  </head>
+  <body>
+    <h1>AI Memory</h1>
+    <p>Captures selected text first. Otherwise it tries common chat-message containers, then the visible page text.</p>
+    <button id="archiveBtn" type="button">Archive this page</button>
+    <button id="settingsBtn" type="button">Server settings</button>
+    <p id="status">Ready.</p>
+    <script src="popup.js"></script>
+  </body>
+</html>
